@@ -1,0 +1,8 @@
+button{
+ padding: 10px;             /* Espacio interior */
+  background-color: #29cf2f; /* Fondo verde */
+  color: white;              /* Texto blanco */
+  border: none;              /* Sin borde */
+  border-radius: 4px;        /* Bordes redondeados */
+  cursor: pointer;           /* Cambia el cursor al pasar por encima */
+}

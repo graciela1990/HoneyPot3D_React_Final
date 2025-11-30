@@ -1,0 +1,23 @@
+/* Estilo para el encabezado de la página */
+header {
+  background-color: #f3efca; /* color Fondo  */
+  color: rgb(0, 0, 0);      /* color Texto  */
+  padding: 30px;             /* Espacio interior */
+  display: flex;             /* Activa Flexbox */
+  align-items: flex-start;    /* coloca los objetos a lo largo del eje secundario */
+  gap: 50px;  
+
+}
+
+
+.encabezado{
+  padding: 0;                /* Elimina relleno */
+  display: flex;             /* Activa Flexbox */
+  align-items: flex-start;    /* coloca los objetos a lo largo del eje secundario */
+  gap: 30px;   
+}
+
+.encabezado img {
+  height: 2%;
+  padding: 2%;
+}

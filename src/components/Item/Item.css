@@ -1,0 +1,6 @@
+img {
+  width: 300px;              /* Ancho fijo */
+  height: 300px;             /* Alto fijo */
+  object-fit: cover;         /* Cubre el área sin deformarse */
+  border: 4px solid;
+}

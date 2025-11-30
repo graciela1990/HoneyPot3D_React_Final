@@ -1,0 +1,15 @@
+/* Estilo para el pie de página */
+footer {
+  background-color: #000000;    /* Fondo negro */
+  color: white;              /* Texto blanco */
+  text-align: center;        /* Centrado de texto */
+  padding: 15px;             /* Espacio interior */
+  margin-top: 30px;          /* Separación del contenido anterior */
+  
+}
+footer ul{
+  list-style: none;          /* Elimina viñetas */
+  display: flex;             /* Activa Flexbox */
+  flex-direction: column;   /* Centra los elementos verticalmente */
+  gap:20px;                 /* Espacio entre los ítems de la lista */
+}

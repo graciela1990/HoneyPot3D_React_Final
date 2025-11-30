@@ -1,0 +1,20 @@
+/* Barra de Navegación  */
+nav ul {
+  list-style: none;          /* Elimina viñetas */
+  padding: 5px;                /* Elimina relleno */
+  display: flex;             /* Activa Flexbox */
+  justify-content: space-around;   /* Centra los elementos horizontalmente */
+  gap: 40px;                 /* Espacio entre los ítems de la lista */
+}
+nav{
+    background-color: #FEAD02ff;
+    padding: 5px;}
+
+
+/* Enlaces del menú */
+nav ul li a {
+  color: rgb(0, 0, 0);              /* Texto negro */
+  text-decoration: none;     /* Sin subrayado */
+  padding: 20px;             /* Espacio interior */
+  font-weight: bold;         /* Negrita */  
+}
